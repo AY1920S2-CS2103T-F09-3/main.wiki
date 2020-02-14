@@ -19,18 +19,12 @@
 19. As an advanced command line user, I want certain keys to do the same things as they would in the terminal (e.g. arrowUp cycles through command history)
 20. As a user, I want to be able to access links that provide me with information regarding my graduation requirements.
 21. As a user, I want to be able the links I find useful to the default links file and access them in the same way.
-22. As a 
-17.
-18.
-19.
-20.
-21.
-22.
-23.
-24.
-25.
-26.
-27.
-28.
-29.
-30.
+22. As a user, I want to be able to undo my last command.
+23. As a user, I want to be able to know how many semesters I have left before I can graduate.
+24. As a user, I want the program to suggest what modules I can take for the semester.
+25. As a user, I want to be able to export the data to an excel sheet in case I need to submit a study plan (e.g. for exchange).
+26. As a user, I want to be able to issue batch commands (e.g. "/done cs2103T cs2101 ..." marks multiple modules as done)
+27. As a user, I want to see what level of honours I am currently at.
+28. As a user, I want the program to give me suggestions when I make a typo in a command.
+29. As a user, I want a dark mode.
+30. As a user, I want to be able to reset the program and erase all saved data.
