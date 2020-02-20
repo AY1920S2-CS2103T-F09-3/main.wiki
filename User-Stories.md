@@ -4,7 +4,6 @@
 4. As a fickle user, I want to be able to change the graduation requirements which I assigned to a course.
 5. As a fickle user, I want to be able to change the modules which I assigned to a graduation requirement when I feel like changing my study plan.
 6. As a fickle user, I want to be able to have the option to defer adding modules to a graduation requirement so that I can delay making up my mind on which modules I wish to take.
-7. As a user, I want to be able to see information regarding my graduation requirements at a simple command.
 8. As a user, I want to be able to see information regarding the course I created, including graduation requirements, modules and gaps (e.g. modules that are unassigned) that need to be filled
 9. As a user, I want to be able to see the latest updated information about any module.
 10. As a user, I want to be able to mark when a module is completed.
